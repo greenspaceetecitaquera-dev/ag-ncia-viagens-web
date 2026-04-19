@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estillo.css">
+    <script src="libs/jquery.js"></script>
+    <title>Rn.Ph - Reservar</title>
+</head>
+
+<body>
+
+    <div class="menuCima">
+        <a href="index.html"><img src="imgs/logo1Edit.png"></a>
+        <!-- <h1>RN.PH</h1> -->
+        <h1>Agência de Viagens</h1>
+    </div>
+
+
+    <div class="menu">
+        <ul>
+            <a href="internacional.html">
+                <li>Internacionais</li>
+            </a>
+            <a href="nacionais.html">
+                <li>Nacionais</li>
+            </a>
+            <a href="contato.html" target="_blank">
+                <li>Contato</li>
+            </a>
+            <a href="quemsomos.html">
+                <li>Quem somos nós?</li>
+            </a>
+            <a href="cadastro.html" target="_blank">
+                <li>Cadastrar-se</li>
+            </a>
+        </ul>
+
+
+    </div>
+
+    <div class="pacotes">
+        <!-- <h2>Viaje pelo Brasil e pelo mundo</h2> -->
+        <h1 id="pacotes">Reservar</h1>
+    </div>
+
+    <div class="promocoes1">
+        <h1>Faça sua reserva aqui para sua melhor viagem</h1>
+    </div>
+
+    <div class="assentos">
+        <script>
+            for(x=1;x<=27;x++){
+                document.write("<div><p>Assento "+x+"</p><p class=ocupante></p><img src=imgs/cadeiraazul.png id=assento1 data-nome=phrn></div>");
+            }
+        </script>
+
+    </div>
+
+
+
+    <div class="promocoes1">
+        <h1>Destinos incríveis pra você e sua família!</h1>
+    </div>
+
+    <div class="banner">
+        <div id="btesq" class="btimage"><</div>
+        <div id="btdir" class="btimage">></div>
+        <img src="#" alt="" id="imagemBanner">
+    </div>
+
+
+    
+<!-- 
+    <div class="pacote1">
+        
+
+    </div> -->
+
+
+
+
+    <div class="rodape">
+        <h2>Viaje pelo Brasil e pelo mundo</h2>
+    </div>
+
+    <div class="rodape1">
+        <form action="">
+            <h1>Inscreva-se para receber ofertas exclusivas</h1>
+            <h2>
+                <input type="text" name="email" id="email" placeholder=" Insira seu e-mail " onclick="">
+                <a href="cadastro.html"><input type="button" id="receber" value="Quero recebê-las"></a>
+            </h2>
+        </form>
+
+        <div id="finalSite">
+            <div>
+                <h2>Mapa do Site</h2>
+                <br>
+                <a href="index.html"><h3>Início</h3></a>
+                <a href="internacional.html" target="_blank"><h3>Internacionais</h3></a>
+                <a href="nacionais.html" target="_blank"><h3>Nacionais</h3></a>
+                <a href="reservas.html"><h3>Reservar</h3></a>
+                <a href="contato.html" target="_blank"><h3>Contato</h3></a>
+                <a href="quemsomos.html" target="_blank"><h3>Quem somos nós?</h3></a>
+            </div>
+
+            <div>
+                <h2>RN.PH Viagens</h2>
+                <br>
+                <a href="quemsomos.html" target="_blank"><h3>Sobre nós</h3></a>
+            </div>
+
+            <div>
+                <h2>Atendimento ao Cliente</h2>
+                <br>
+                <a href="contato.html" target="_blank"><h3>Pedir ajuda</h3></a>
+                <h3>Central de Atendimento </h3>
+                <h3>11 3003 9282</h3>
+                <h3>Segunda à Sábado: 09h às 21h</h3>
+                <h3>e-mail: rnphviagens@gmail.com</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
